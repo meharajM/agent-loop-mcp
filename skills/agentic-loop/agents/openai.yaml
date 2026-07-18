@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agentic Loop"
+  short_description: "Persist and resume long-running agent loops"
+  default_prompt: "Use $agentic-loop when an agent needs persistent memory, context compaction, or self-healing loop recovery."
+
+policy:
+  allow_implicit_invocation: true

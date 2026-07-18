@@ -1,6 +1,11 @@
 ---
-name: Agentic Loop Memory Server
-description: A powerful persistent memory and state-management system serving to allow any AI to execute autonomous agent loops, self-heal, and prevent context window exhaustion.
+name: agentic-loop
+description: Run long-lived autonomous agent loops with persistent memory, context-window compaction, self-healing retries, and resumable state. Use when an AI coding agent must retain progress across sessions, recover from failures, or avoid context exhaustion.
+license: ISC
+metadata:
+  author: meharajM
+  version: "1.0.3"
+  repository: meharajM/agent-loop-mcp
 ---
 
 # Agentic Loop Memory Server Skill ♾️
